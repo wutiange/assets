@@ -1,21 +1,21 @@
-# Assets
+[简体中文](README.md) | [English](README.en.md)
 
-This repository stores public downloadable artifacts used by the documentation
-and simulator tools.
+# 资源仓库
 
-## Plugin packages
+本仓库保存文档和模拟器工具使用的公开下载资源。
 
-- `smart_wheelchair_web_plugin.zip` — downloadable plugin package
-- Stable URL:
+## 插件包
+
+- `smart_wheelchair_web_plugin.zip` — 可下载的插件包
+- 稳定地址：
   `https://raw.githubusercontent.com/wutiange/assets/master/smart_wheelchair_web_plugin.zip`
 
-## Updating an artifact
+## 更新资源
 
-1. Build and test the package in its source project.
-2. Verify the archive with `unzip -t`.
-3. Record its SHA-256 checksum.
-4. Copy the verified ZIP to the repository root and commit it.
-5. Push the commit and verify the public Raw URL.
+1. 在源项目中构建并测试插件包。
+2. 使用 `unzip -t` 验证压缩包。
+3. 记录 SHA-256 校验值。
+4. 将验证后的 ZIP 复制到本仓库根目录并提交。
+5. 推送提交并验证公开 Raw URL。
 
-Do not commit keystores, passwords, tokens, signing configuration or source
-credentials to this repository.
+不要将 keystore、密码、Token、签名配置或源项目凭据提交到本仓库。
